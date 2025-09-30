@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Collection Comparator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="animated-bg min-h-screen flex flex-col items-center justify-center text-white font-sans">
+  
+  <!-- Cover Page -->
+  <div id="cover" class="fixed inset-0 flex flex-col items-center justify-center bg-gradient-to-br from-blue-900 to-blue-500 z-50 transition-opacity duration-1000">
+    <h1 class="text-5xl font-extrabold mb-4 animate-pulse">📚 Library Comparator</h1>
+    <p class="text-xl mb-6">Compare, Manage, and Explore Book Collections</p>
+    <button onclick="enterApp()" class="px-6 py-3 bg-blue-700 hover:bg-blue-500 rounded-2xl shadow-xl animate-bounce">
+      Enter Library Tool
+    </button>
+  </div>
+
+  <!-- Main App -->
+  <div id="app" class="hidden w-full max-w-6xl p-6 space-y-6">
+    
+    <!-- Add Library -->
+    <div class="flex items-center justify-center space-x-4">
+      <input type="text" id="libraryName" placeholder="Enter Library Name"
+        class="px-4 py-2 w-72 rounded-xl bg-gray-800 text-white focus:ring-2 focus:ring-blue-400">
+      <button onclick="addLibrary()" 
+        class="px-5 py-2 rounded-xl bg-gradient-to-r from-purple-600 to-blue-600 hover:scale-105 transition-transform">
+        ➕ Add Library
+      </button>
+    </div>
+
+    <!-- Libraries Tabs -->
+    <div id="libraryTabs" class="flex space-x-4 overflow-x-auto pb-2"></div>
+
+    <!-- Active Library Content -->
+    <div id="libraryContent" class="bg-gray-900 bg-opacity-70 p-6 rounded-3xl shadow-2xl transition-all"></div>
+
+    <!-- Comparison -->
+    <div class="mt-10">
+      <button onclick="compareBooks()" 
+        class="px-6 py-3 bg-green-600 hover:bg-green-500 rounded-2xl shadow-md">
+        🔍 Compare Libraries
+      </button>
+      <div id="comparisonTable" class="mt-6 opacity-0 transition-opacity duration-700"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

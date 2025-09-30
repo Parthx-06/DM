@@ -1,0 +1,23 @@
+/* Background animation */
+.animated-bg {
+  /* NEW GRADIENT: Deep Indigo -> Dark Teal -> Muted Blue */
+  background: linear-gradient(270deg, #1C274C, #184C4F, #304E67);
+  background-size: 600% 600%;
+  animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Glowing book box */
+.book-box {
+  animation: glowFade 3s ease-in-out infinite alternate;
+}
+
+@keyframes glowFade {
+  from { box-shadow: 0 0 10px #60a5fa; }
+  to { box-shadow: 0 0 20px #3b82f6; }
+}
